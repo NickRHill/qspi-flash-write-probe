@@ -1,0 +1,25 @@
+JEDEC ID EF 40 15 (Winbond), 2048 KB
+Testing in blank sector 1BF000
+Uninterrupted: 8 bytes take 17 us, 128 bytes take 181 us
+
+| Reset after (us) | Sent FF over 00: reading 1 (of 32) | Sent 00 over FF: reading 1 (of 992) | Not sent, holding 00: reading 1 (of 992) |
+|---|---|---|---|
+| 12 | 0 | 936 | 0 |
+| 24 | 0 | 864 | 0 |
+| 36 | 0 | 792 | 0 |
+| 48 | 0 | 720 | 0 |
+| 60 | 0 | 648 | 0 |
+| 72 | 0 | 576 | 0 |
+| 84 | 0 | 512 | 0 |
+| 97 | 0 | 432 | 0 |
+| 109 | 0 | 360 | 0 |
+| 121 | 0 | 288 | 0 |
+| 133 | 0 | 216 | 0 |
+| 145 | 0 | 152 | 0 |
+| 157 | 0 | 72 | 0 |
+| 169 | 0 | 8 | 0 |
+| not reset | 0 | 0 | 0 |
+
+Programming FF over 00: the byte stays 00 (result is old AND new)
+Bytes not sent: no change seen (14 resets landed during the write).
+Sector 1BF000 erased again

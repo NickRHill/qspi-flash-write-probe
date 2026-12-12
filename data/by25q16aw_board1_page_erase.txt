@@ -1,0 +1,51 @@
+PONG FLASH_BITS
+CUT 100000 at 0 us; SR1 03@0 00@1819
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+CUT 100200 at 902 us; SR1 03@902 00@908
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+CUT 100400 at 102 us; SR1 FF@102 00@206
+  /4   ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+CUT 100600 at 202 us; SR1 03@202 00@208
+  /4   ones: sent 0->1 24/32  sent 1->0 32/32  unsent 0 720/992  unsent 1 992/992
+  /6   ones: sent 0->1 23/32  sent 1->0 32/32  unsent 0 722/992  unsent 1 992/992
+  /16  ones: sent 0->1 23/32  sent 1->0 32/32  unsent 0 722/992  unsent 1 992/992
+  /64  ones: sent 0->1 23/32  sent 1->0 32/32  unsent 0 715/992  unsent 1 992/992
+CUT 100800 at 302 us; SR1 03@302 00@308
+  /4   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+CUT 100A00 at 402 us; SR1 03@402 00@408
+  /4   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+CUT 100C00 at 502 us; SR1 03@502 00@508
+  /4   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+CUT 100E00 at 602 us; SR1 03@602 00@608
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+CUT 101000 at 702 us; SR1 03@702 00@708
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+CUT 101200 at 802 us; SR1 03@802 00@808
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992

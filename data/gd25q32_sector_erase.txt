@@ -1,0 +1,53 @@
+JEDEC ID   C8 40 16  (maker, type, capacity 2^22 bytes)
+SR1 (0x05) 00  00000000
+SR2 (0x35) 00  00000000
+SR3 (0x15) 20  00100000
+210000   8 bytes, not cut; SR1 03@0 00@24
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210100   8 bytes, reset at    6 us; SR1 01@6 00@13
+  /6  ones: sent FF over 00  0/32  sent 00 over FF  32/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF  32/32   unsent 0   0/992  unsent 1 992/992
+210200   8 bytes, reset at   11 us; SR1 01@11 00@18
+  /6  ones: sent FF over 00  0/32  sent 00 over FF  29/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF  29/32   unsent 0   0/992  unsent 1 992/992
+210300   8 bytes, reset at   21 us; SR1 01@21 00@28
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210400   8 bytes, reset at   41 us; SR1 01@41 00@45
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210500   8 bytes, reset at   81 us; SR1 01@81 00@85
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210600   8 bytes, reset at  151 us; SR1 01@151 00@155
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210700   8 bytes, reset at  201 us; SR1 01@201 00@205
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210800   8 bytes, reset at  301 us; SR1 01@301 00@305
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210900   8 bytes, reset at  501 us; SR1 01@501 00@505
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210A00   8 bytes, reset at  801 us; SR1 01@801 00@805
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/32   unsent 0   0/992  unsent 1 992/992
+210B00 128 bytes, not cut; SR1 03@0 00@129
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/992  unsent 0   0/992  unsent 1  32/32
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/992  unsent 0   0/992  unsent 1  32/32
+210C00 128 bytes, reset at   51 us; SR1 01@51 00@58
+  /6  ones: sent FF over 00  0/32  sent 00 over FF 859/992  unsent 0   0/992  unsent 1  32/32
+  /64 ones: sent FF over 00  0/32  sent 00 over FF 858/992  unsent 0   0/992  unsent 1  32/32
+210D00 128 bytes, reset at  101 us; SR1 01@101 00@108
+  /6  ones: sent FF over 00  0/32  sent 00 over FF 207/992  unsent 0   0/992  unsent 1  32/32
+  /64 ones: sent FF over 00  0/32  sent 00 over FF 206/992  unsent 0   0/992  unsent 1  32/32
+210E00 128 bytes, reset at  201 us; SR1 01@201 00@205
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/992  unsent 0   0/992  unsent 1  32/32
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/992  unsent 0   0/992  unsent 1  32/32
+210F00 128 bytes, reset at  301 us; SR1 01@301 00@305
+  /6  ones: sent FF over 00  0/32  sent 00 over FF   0/992  unsent 0   0/992  unsent 1  32/32
+  /64 ones: sent FF over 00  0/32  sent 00 over FF   0/992  unsent 0   0/992  unsent 1  32/32
+Sector erase 19037 us; sector blank

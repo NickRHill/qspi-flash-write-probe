@@ -1,0 +1,26 @@
+JEDEC ID 68 10 15 (BYTe / Boya), 2048 KB
+Testing in blank sector 1E0000
+Uninterrupted: 8 bytes take 1820 us, 128 bytes take 1771 us
+
+| Reset after (us) | Sent FF over 00: reading 1 (of 32) | Sent 00 over FF: reading 1 (of 992) | Not sent, holding 00: reading 1 (of 992) |
+|---|---|---|---|
+| 118 | 8 | 992 | 104 |
+| 236 | 32 | 992 | 992 |
+| 354 | 32 | 992 | 992 |
+| 472 | 32 | 992 | 734 |
+| 590 | 32 | 0 | 0 |
+| 708 | 32 | 0 | 0 |
+| 826 | 32 | 0 | 0 |
+| 945 | 32 | 0 | 0 |
+| 1063 | 32 | 0 | 0 |
+| 1181 | 32 | 0 | 0 |
+| 1299 | 32 | 0 | 0 |
+| 1417 | 32 | 0 | 0 |
+| 1535 | 32 | 0 | 0 |
+| 1653 | 32 | 0 | 0 |
+| not reset | 32 | 0 | 0 |
+
+Programming FF over 00: the byte becomes FF (new value replaces old)
+Bytes not sent: ERASED AND WRITTEN BACK during the write (up to 992 of 992 bits read 1).
+  Every program operation, however short, cycles the whole page.
+Sector 1E0000 erased again

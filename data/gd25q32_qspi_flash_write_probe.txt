@@ -1,0 +1,25 @@
+JEDEC ID C8 40 16 (GigaDevice), 4096 KB
+Testing in blank sector 3FE000
+Uninterrupted: 8 bytes take 26 us, 128 bytes take 130 us
+
+| Reset after (us) | Sent FF over 00: reading 1 (of 32) | Sent 00 over FF: reading 1 (of 992) | Not sent, holding 00: reading 1 (of 992) |
+|---|---|---|---|
+| 9 | 0 | 992 | 0 |
+| 17 | 0 | 967 | 0 |
+| 26 | 0 | 949 | 0 |
+| 35 | 0 | 901 | 0 |
+| 43 | 0 | 891 | 0 |
+| 52 | 0 | 828 | 0 |
+| 61 | 0 | 658 | 0 |
+| 69 | 0 | 563 | 0 |
+| 78 | 0 | 456 | 0 |
+| 87 | 0 | 373 | 0 |
+| 95 | 0 | 286 | 0 |
+| 104 | 0 | 175 | 0 |
+| 113 | 0 | 45 | 0 |
+| 121 | 0 | 0 | 0 |
+| not reset | 0 | 0 | 0 |
+
+Programming FF over 00: the byte stays 00 (result is old AND new)
+Bytes not sent: no change seen (12 resets landed during the write).
+Sector 3FE000 erased again

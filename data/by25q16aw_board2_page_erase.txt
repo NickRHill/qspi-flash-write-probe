@@ -1,0 +1,54 @@
+JEDEC ID   68 10 15  (maker, type, capacity 2^21 bytes)
+SR1 (0x05) 00  00000000
+SR2 (0x35) 02  00000010
+SR3 (0x15) 00  00000000
+CUT 100000 at 0 us; SR1 03@0 00@1901
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+CUT 100200 at 102 us; SR1 FF@102 00@206
+  /4   ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   0/992  unsent 1 992/992
+CUT 100400 at 152 us; SR1 03@152 FF@160 00@262
+  /4   ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   1/992  unsent 1 992/992
+  /6   ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   1/992  unsent 1 992/992
+  /16  ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   1/992  unsent 1 992/992
+  /64  ones: sent 0->1  0/32  sent 1->0 32/32  unsent 0   1/992  unsent 1 992/992
+CUT 100600 at 202 us; SR1 03@202 00@210
+  /4   ones: sent 0->1 23/32  sent 1->0 32/32  unsent 0 822/992  unsent 1 992/992
+  /6   ones: sent 0->1 22/32  sent 1->0 32/32  unsent 0 816/992  unsent 1 992/992
+  /16  ones: sent 0->1 21/32  sent 1->0 32/32  unsent 0 811/992  unsent 1 992/992
+  /64  ones: sent 0->1 23/32  sent 1->0 32/32  unsent 0 800/992  unsent 1 992/992
+CUT 100800 at 252 us; SR1 03@252 FF@260 00@362
+  /4   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 990/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 991/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 990/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 991/992  unsent 1 992/992
+CUT 100A00 at 302 us; SR1 03@302 FF@310 00@412
+  /4   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+CUT 100C00 at 502 us; SR1 03@502 FF@510 00@612
+  /4   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 992/992  unsent 1 992/992
+CUT 100E00 at 552 us; SR1 03@552 FF@560 00@662
+  /4   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 424/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 430/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 419/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0 32/32  unsent 0 427/992  unsent 1 992/992
+CUT 101000 at 602 us; SR1 03@602 FF@610 00@712
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+CUT 101200 at 902 us; SR1 03@902 FF@910 00@1012
+  /4   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /6   ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /16  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
+  /64  ones: sent 0->1 32/32  sent 1->0  0/32  unsent 0   0/992  unsent 1 992/992
